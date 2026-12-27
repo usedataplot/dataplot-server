@@ -1,0 +1,60 @@
+{
+  "name": "@usedataplot/server",
+  "version": "0.1.1",
+  "description": "The DataPlot SDK for servers: Node.js and Bun.",
+  "keywords": [
+    "analytics",
+    "product-analytics",
+    "events",
+    "node",
+    "server",
+    "dataplot"
+  ],
+  "homepage": "https://github.com/usedataplot/dataplot-server#readme",
+  "bugs": "https://github.com/usedataplot/dataplot-server/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usedataplot/dataplot-server.git"
+  },
+  "author": "DataPlot",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "bun scripts/build-sdk.ts",
+    "example": "bun run build && node example/server.ts",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "typecheck": "tsc --noEmit && bun run --filter './packages/*' typecheck && tsc --noEmit -p example",
+    "test": "vitest run",
+    "check": "bun run lint && bun run build && bun run typecheck && bun run test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/node": "26.6.5",
+    "typescript": "7.0.2",
+    "@dataplot/protocol": "workspace:*",
+    "@dataplot/sdk-core": "workspace:*",
+    "vitest": "5.0.5"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "packageManager": "bun@1.4.0",
+  "workspaces": [
+    "packages/*"
+  ]
+}
