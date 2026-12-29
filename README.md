@@ -110,8 +110,18 @@ Somebody whose country is not known gets the project's rules for Europe.
 
 ## Other platforms
 
-There are SDKs for [browsers](https://github.com/usedataplot/dataplot-web), [React Native](https://github.com/usedataplot/dataplot-react-native) and
-[Swift](https://github.com/usedataplot/dataplot-swift) too.
+There are SDKs for [browsers](https://github.com/usedataplot/dataplot-web), [React
+Native](https://github.com/usedataplot/dataplot-react-native),
+[Swift](https://github.com/usedataplot/dataplot-swift),
+[Kotlin](https://github.com/usedataplot/dataplot-kotlin),
+[Flutter](https://github.com/usedataplot/dataplot-flutter),
+[Python](https://github.com/usedataplot/dataplot-python),
+[Go](https://github.com/usedataplot/dataplot-go), [PHP](https://github.com/usedataplot/dataplot-php),
+[Ruby](https://github.com/usedataplot/dataplot-ruby),
+[Java](https://github.com/usedataplot/dataplot-java),
+[.NET](https://github.com/usedataplot/dataplot-dotnet),
+[Unity](https://github.com/usedataplot/dataplot-unity) and [Unreal
+Engine](https://github.com/usedataplot/dataplot-unreal) too.
 
 ## Help and contributing
 
